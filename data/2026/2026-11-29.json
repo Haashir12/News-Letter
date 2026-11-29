@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-29",
+  "run_timestamp": "2026-11-29T09:46:25.726663+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 4,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "Flipkart\u2019s Losing Its Edge, And Walmart\u2019s Patience",
+          "summary": "Flipkart CEO Kalyan Krishnamurthy recently visited Walmart's headquarters in Bentonville, Arkansas, amid growing concerns over the Indian e-commerce giant's market edge and performance. The report highlights potential strategic shifts and increased scrutiny from parent company Walmart as competition intensifies in the Indian e-commerce landscape.",
+          "country": "India",
+          "importance": 6,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Flipkart-Outline-ftr.jpg",
+          "published": "2026-11-29T05:30:38+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Iran",
+      "stories": [
+        {
+          "headline": "Iran reportedly used Starlink in military operations against U.S.",
+          "summary": "According to a classified U.S. Defense Department report, Iran reportedly used SpaceX's Starlink satellite internet service to maintain military communications and oversee attack drone operations against United States forces. The network was reportedly adopted as a backup after traditional Iranian communication systems were targeted by U.S. strikes. A Pentagon spokesperson stated the department is not aware of the report's existence, while SpaceX CEO Elon Musk was reportedly unaware of the service's unauthorized use.",
+          "country": "Iran",
+          "importance": 7,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+          "published": "2026-11-28T22:28:01+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "stories": [
+        {
+          "headline": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+          "summary": "Health-tech companies and hospitals are deploying artificial intelligence to automate staff shift scheduling and reduce administrative burdens for clinicians. London-based Patchwork Health is among the firms developing AI tools to help healthcare systems like the NHS manage complex rotas as part-time work among doctors increases.",
+          "country": "United Kingdom",
+          "importance": 4,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1920&h=1080",
+          "published": "2026-11-29T06:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Govee\u2019s smart outdoor lights are 30 percent off just in time for the holidays",
+          "summary": "Govee has discounted its 50-foot Permanent Outdoor Lights 2 to $125.99 for Black Friday, matching its lowest price to date. Additionally, the 100-foot version is available for $179.99 across Amazon, Walmart, and Govee's website.",
+          "country": "United States",
+          "importance": 1,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "published": "2026-11-28T21:15:00+00:00"
+        }
+      ]
+    }
+  ]
+}
