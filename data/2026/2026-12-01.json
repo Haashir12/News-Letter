@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "run_timestamp": "2026-12-01T18:31:28.304750+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 3,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+          "summary": "Nvidia CEO Jensen Huang delivered prepared remarks ahead of a closed-door US Congressional testimony addressing concerns over export control violations and potential chip diversion to China. In his statement, Huang maintained that Nvidia has complied with all national security laws, did not knowingly sell restricted chips for diversion, and did not share sensitive information with Megaspeed executive Alice Huang.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+          "published": "2026-12-01T18:21:16+00:00"
+        },
+        {
+          "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
+          "summary": "Amazon Web Services announced a new open-weight artificial intelligence model named Ergo at its annual re:Invent conference in Las Vegas. The launch provides AWS customers with a U.S.-developed open-weight option as potential federal regulations and crackdowns on Chinese generative AI models loom.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080",
+          "published": "2026-12-01T17:45:01+00:00"
+        },
+        {
+          "headline": "Active Surfaces raises US$8M to stick solar on the roofs silicon can\u2019t reach",
+          "summary": "Active Surfaces has raised $8 million in seed funding to commercialize its ultra-lightweight, flexible solar panel technology. The thin-film technology is designed for installation on warehouses and commercial roofs that cannot support the weight of conventional silicon solar arrays.",
+          "country": "United States",
+          "importance": 4,
+          "source": "e27 (Southeast Asia)",
+          "source_url": "https://e27.co/active-surfaces-raises-us8m-to-stick-solar-on-the-roofs-silicon-cant-reach-20261201/",
+          "image_url": "https://e27.co/wp-content/uploads/2026/12/Active_Surface.jpeg",
+          "published": "2026-12-01T17:59:26+00:00"
+        }
+      ]
+    }
+  ]
+}

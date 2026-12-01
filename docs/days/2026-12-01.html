@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-01 — Global Signal</title>
+<meta name="description" content="A weekly dispatch of the world's most notable tech developments, organized by country.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Archivo:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="masthead">
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>LAST CHECK: December 1, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 1, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 1, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+    </div>
+  </div>
+  <div class="masthead__inner">
+    <p class="masthead__mark">
+      <a href="../index.html" class="masthead__lockup">
+        <img src="../assets/logo-mark.svg" alt="" class="masthead__logo" width="40" height="40">
+        Global Signal
+      </a>
+    </p>
+    <p class="masthead__tagline">Tech developments from around the world, by dateline — checked automatically, every day.</p>
+  </div>
+</div>
+
+<nav class="country-nav" aria-label="Filter by country">
+  <a href="#top" class="country-nav__all is-active" data-filter="all">All</a>
+  
+  <a href="#united-states" data-filter="united-states">United States<span class="count">3</span></a>
+  
+</nav>
+
+
+<main>
+  <p class="run-note"><strong>Checked December 1, 2026</strong> — 3 stories across 1 country.</p>
+
+  
+  <section class="dispatch" id="united-states">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">United States</span>
+      <span class="dateline__date">December 1, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy</h2>
+        <img class="story__media" src="https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080" alt="" loading="lazy">
+        <p class="story__body">Nvidia CEO Jensen Huang delivered prepared remarks ahead of a closed-door US Congressional testimony addressing concerns over export control violations and potential chip diversion to China. In his statement, Huang maintained that Nvidia has complied with all national security laws, did not knowingly sell restricted chips for diversion, and did not share sensitive information with Megaspeed executive Alice Huang.</p>
+        <p class="story__source">December 1, 2026 · Source: <a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html" rel="noopener" target="_blank">CNBC Technology</a></p>
+      </article>
+      
+      <article class="story">
+        <h2 class="story__headline">Amazon releases open-weight AI model as potential China crackdown looms</h2>
+        <img class="story__media" src="https://image.cnbcfm.com/api/v1/image/108561109-1796079232281-gettyimages-2249060109-776419988_09.jpeg?v=1796079299&w=1920&h=1080" alt="" loading="lazy">
+        <p class="story__body">Amazon Web Services announced a new open-weight artificial intelligence model named Ergo at its annual re:Invent conference in Las Vegas. The launch provides AWS customers with a U.S.-developed open-weight option as potential federal regulations and crackdowns on Chinese generative AI models loom.</p>
+        <p class="story__source">December 1, 2026 · Source: <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html" rel="noopener" target="_blank">CNBC Technology</a></p>
+      </article>
+      
+      <article class="story">
+        <h2 class="story__headline">Active Surfaces raises US$8M to stick solar on the roofs silicon can’t reach</h2>
+        <img class="story__media" src="https://e27.co/wp-content/uploads/2026/12/Active_Surface.jpeg" alt="" loading="lazy">
+        <p class="story__body">Active Surfaces has raised $8 million in seed funding to commercialize its ultra-lightweight, flexible solar panel technology. The thin-film technology is designed for installation on warehouses and commercial roofs that cannot support the weight of conventional silicon solar arrays.</p>
+        <p class="story__source">December 1, 2026 · Source: <a href="https://e27.co/active-surfaces-raises-us8m-to-stick-solar-on-the-roofs-silicon-cant-reach-20261201/" rel="noopener" target="_blank">e27 (Southeast Asia)</a></p>
+      </article>
+      
+    
+  </section>
+  
+</main>
+
+<footer class="site-footer">
+  <p>Global Signal is generated automatically by a daily script that reads public tech-news feeds and summarizes them. The homepage shows a rolling 30 days of coverage. It can make mistakes — check the linked source before relying on anything here. · <a href="../archive.html">Archive</a> · <a href="../subscribe.html">Subscribe</a> · <a href="../index.html">Latest</a></p>
+</footer>
+<script>
+(function () {
+  var pills = document.querySelectorAll('.country-nav a[data-filter]');
+  var sections = document.querySelectorAll('.dispatch');
+  if (!pills.length || !sections.length) return;
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = pill.getAttribute('data-filter');
+
+      pills.forEach(function (p) { p.classList.remove('is-active'); });
+      pill.classList.add('is-active');
+
+      sections.forEach(function (sec) {
+        sec.style.display = (target === 'all' || sec.id === target) ? '' : 'none';
+      });
+
+      var top = document.getElementById('top');
+      if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
