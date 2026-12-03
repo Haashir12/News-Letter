@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "run_timestamp": "2026-12-02T23:46:00.736667+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 3,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+          "summary": "Nvidia CEO Jensen Huang is set to appear before a public US Senate hearing following hours of private testimony regarding company operations and national security concerns. Lawmakers noted that Huang did not deny awareness that US-manufactured computer chips had been diverted to China, raising further questions about compliance with tech export controls.",
+          "country": "United States",
+          "importance": 7,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+          "published": "2026-12-02T23:42:43+00:00"
+        },
+        {
+          "headline": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+          "summary": "The US National Security Agency (NSA) has issued a cybersecurity advisory urging immediate adoption of post-quantum cryptography. The agency cited recent advances in AI-assisted cryptanalysis, disclosed by frontier AI companies, as an immediate threat to current public-key cryptography alongside the long-term risk of quantum computing.",
+          "country": "United States",
+          "importance": 7,
+          "source": "The Register",
+          "source_url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+          "image_url": "https://image.theregister.com/?imageId=226933&width=800",
+          "published": "2026-12-02T21:59:00+00:00"
+        },
+        {
+          "headline": "Lutnick says he\u2019s OK with public Senate hearing on Dec. 17: \u2018I have nothing to hide\u2019",
+          "summary": "U.S. Commerce Secretary Howard Lutnick has agreed to testify publicly before the Senate Banking Committee on December 17 regarding Nvidia chip exports and potential diversion to China. The hearing follows congressional pressure for oversight regarding national security concerns tied to advanced semiconductor technology.",
+          "country": "United States",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108551113-1794584851849-gettyimages-2271953545-AA_22042026_2750074.jpeg?v=1796230817&w=1920&h=1080",
+          "published": "2026-12-02T23:16:08+00:00"
+        }
+      ]
+    }
+  ]
+}

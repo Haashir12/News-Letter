@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-02 — Global Signal</title>
+<meta name="description" content="A weekly dispatch of the world's most notable tech developments, organized by country.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Archivo:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="masthead">
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>LAST CHECK: December 2, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 2, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 2, 2026 · 3 STORIES · 1 COUNTRIES · NEXT CHECK: TOMORROW</span>
+    </div>
+  </div>
+  <div class="masthead__inner">
+    <p class="masthead__mark">
+      <a href="../index.html" class="masthead__lockup">
+        <img src="../assets/logo-mark.svg" alt="" class="masthead__logo" width="40" height="40">
+        Global Signal
+      </a>
+    </p>
+    <p class="masthead__tagline">Tech developments from around the world, by dateline — checked automatically, every day.</p>
+  </div>
+</div>
+
+<nav class="country-nav" aria-label="Filter by country">
+  <a href="#top" class="country-nav__all is-active" data-filter="all">All</a>
+  
+  <a href="#united-states" data-filter="united-states">United States<span class="count">3</span></a>
+  
+</nav>
+
+
+<main>
+  <p class="run-note"><strong>Checked December 2, 2026</strong> — 3 stories across 1 country.</p>
+
+  
+  <section class="dispatch" id="united-states">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">United States</span>
+      <span class="dateline__date">December 2, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">What we've learned and what we still don't know as Jensen Huang appears for public hearing</h2>
+        <img class="story__media" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg" alt="" loading="lazy">
+        <p class="story__body">Nvidia CEO Jensen Huang is set to appear before a public US Senate hearing following hours of private testimony regarding company operations and national security concerns. Lawmakers noted that Huang did not deny awareness that US-manufactured computer chips had been diverted to China, raising further questions about compliance with tech export controls.</p>
+        <p class="story__source">December 2, 2026 · Source: <a href="https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss" rel="noopener" target="_blank">BBC Technology</a></p>
+      </article>
+      
+      <article class="story">
+        <h2 class="story__headline">NSA pushes post-quantum cryptography, but quantum computers not the cause</h2>
+        <img class="story__media" src="https://image.theregister.com/?imageId=226933&width=800" alt="" loading="lazy">
+        <p class="story__body">The US National Security Agency (NSA) has issued a cybersecurity advisory urging immediate adoption of post-quantum cryptography. The agency cited recent advances in AI-assisted cryptanalysis, disclosed by frontier AI companies, as an immediate threat to current public-key cryptography alongside the long-term risk of quantum computing.</p>
+        <p class="story__source">December 2, 2026 · Source: <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" rel="noopener" target="_blank">The Register</a></p>
+      </article>
+      
+      <article class="story">
+        <h2 class="story__headline">Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’</h2>
+        <img class="story__media" src="https://image.cnbcfm.com/api/v1/image/108551113-1794584851849-gettyimages-2271953545-AA_22042026_2750074.jpeg?v=1796230817&w=1920&h=1080" alt="" loading="lazy">
+        <p class="story__body">U.S. Commerce Secretary Howard Lutnick has agreed to testify publicly before the Senate Banking Committee on December 17 regarding Nvidia chip exports and potential diversion to China. The hearing follows congressional pressure for oversight regarding national security concerns tied to advanced semiconductor technology.</p>
+        <p class="story__source">December 2, 2026 · Source: <a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html" rel="noopener" target="_blank">CNBC Technology</a></p>
+      </article>
+      
+    
+  </section>
+  
+</main>
+
+<footer class="site-footer">
+  <p>Global Signal is generated automatically by a daily script that reads public tech-news feeds and summarizes them. The homepage shows a rolling 30 days of coverage. It can make mistakes — check the linked source before relying on anything here. · <a href="../archive.html">Archive</a> · <a href="../subscribe.html">Subscribe</a> · <a href="../index.html">Latest</a></p>
+</footer>
+<script>
+(function () {
+  var pills = document.querySelectorAll('.country-nav a[data-filter]');
+  var sections = document.querySelectorAll('.dispatch');
+  if (!pills.length || !sections.length) return;
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = pill.getAttribute('data-filter');
+
+      pills.forEach(function (p) { p.classList.remove('is-active'); });
+      pill.classList.add('is-active');
+
+      sections.forEach(function (sec) {
+        sec.style.display = (target === 'all' || sec.id === target) ? '' : 'none';
+      });
+
+      var top = document.getElementById('top');
+      if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
