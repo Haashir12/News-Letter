@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "run_timestamp": "2026-12-04T02:48:10.213950+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 2,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "When Sarvam Became The Poster Child Of Sovereign AI",
+          "summary": "Indian AI startup Sarvam AI has emerged as a key player in India's push for sovereign artificial intelligence capabilities. The development reflects a broader movement within the country to fund and construct indigenous large language models and infrastructure rather than relying solely on foreign AI platforms.",
+          "country": "India",
+          "importance": 6,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Sarvam-AI_YIR_2026_Ftr.jpg",
+          "published": "2026-12-04T01:30:52+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+          "summary": "Sankaet Pathak, CEO of humanoid robotics startup Foundation, has fired co-founder Mike LeBlanc following a dispute over a $4.6 million loan Pathak took from the company to purchase a personal residence. LeBlanc has filed a wrongful termination lawsuit alleging Pathak lied to investors about the loan, and co-founder Arjun Sethi has also departed the company.",
+          "country": "United States",
+          "importance": 5,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108564245-1796343276543-Foundation.jpg?v=1796350333&w=1920&h=1080",
+          "published": "2026-12-04T02:13:48+00:00"
+        }
+      ]
+    }
+  ]
+}
