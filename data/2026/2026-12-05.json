@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "run_timestamp": "2026-12-05T10:05:23.075833+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 7,
+  "countries": [
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "summary": "Skype co-founder and Anthropic investor Jaan Tallinn has warned that governments are unprepared for rapid advancements in artificial intelligence, cautioning against potential human extinction if AI exceeds human control. Speaking on the BBC, Tallinn called for an immediate moratorium on the further training of advanced AI models until effective global safeguards and regulatory frameworks are established.",
+          "country": "Global",
+          "importance": 6,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+          "published": "2026-12-05T06:57:02+00:00"
+        },
+        {
+          "headline": "Anthropic investor warns of 'human extinction' threat from AI",
+          "summary": "Skype co-founder and Anthropic investor Jaan Tallinn warned that governments are unprepared for potential existential threats posed by artificial intelligence. Speaking in a BBC interview, Tallinn urged world leaders to establish regulatory frameworks to control the rapid advancement and impact of AI technologies.",
+          "country": "Global",
+          "importance": 5,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
+          "published": "2026-12-05T09:14:54+00:00"
+        },
+        {
+          "headline": "Somebody Made a Better Desktop App for Spotify",
+          "summary": "Spotifast is a free, open-source desktop client for Spotify that offers a lightweight alternative to the official application. Available for Windows, macOS, and Linux, it uses significantly less memory and storage while adding support for classic Winamp skins and the MilkDrop visualizer.",
+          "country": "Global",
+          "importance": 3,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+          "image_url": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/191:100/w_1280,c_limit/GettyImages-1246534061.jpg",
+          "published": "2026-12-05T10:00:00+00:00"
+        },
+        {
+          "headline": "Meet the face behind a viral AI chatbot",
+          "summary": "A feature by BBC profiles the individual whose likeness was used to create a viral AI chatbot. Clips featuring interactions with the AI model have amassed over 70 million views across video platforms.",
+          "country": "Global",
+          "importance": 3,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
+          "published": "2026-12-05T07:48:33+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Nvidia has delayed submitting its quarterly 10-Q financial report to the U.S. SEC, citing an ongoing board investigation into CEO Jensen Huang. The filing reveals the probe is focused on an affair between Huang and a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling restricted chips to China.",
+          "country": "United States",
+          "importance": 7,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+          "published": "2026-12-05T01:29:08+00:00"
+        },
+        {
+          "headline": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+          "summary": "OpenAI reached approximately $50 billion in annualized revenue by the end of November, representing flat growth over the preceding two months and missing internal projections. The revenue plateau occurred alongside the release of new flagship models, which faced initial adoption challenges compounded by a billing glitch that improperly discounted usage.",
+          "country": "United States",
+          "importance": 7,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+          "published": "2026-12-05T00:14:47+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "stories": [
+        {
+          "headline": "MPs probe the price of Britain's AI infrastructure ambitions",
+          "summary": "A UK parliamentary committee has launched an inquiry into the government's proposed planning framework for large-scale datacenters. MPs are scrutinizing the potential impact of high-capacity data facilities on local energy grids and water supplies, as well as evaluating whether the proposed 100 MW threshold for nationally significant projects is appropriately targeted.",
+          "country": "United Kingdom",
+          "importance": 5,
+          "source": "The Register",
+          "source_url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+          "image_url": "https://image.theregister.com/?imageId=222760&width=800",
+          "published": "2026-12-05T09:24:00+00:00"
+        }
+      ]
+    }
+  ]
+}
