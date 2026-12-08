@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08",
+  "run_timestamp": "2026-12-08T12:45:44.380763+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 3,
+  "countries": [
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Instagram will alert parents when teens interact with likely sextortion scammers",
+          "summary": "Instagram is expanding its safety protections by notifying parents when teens interact with accounts suspected of sextortion scams. The new alerts will provide parents with support resources and guidance on helping teens identify potential online scammers.",
+          "country": "Global",
+          "importance": 5,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published": "2026-12-08T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "stories": [
+        {
+          "headline": "ECC you later: SAP users prepare to sail past 2027 support deadline",
+          "summary": "SAP enterprise users are preparing to miss the vendor's 2027 support deadline for moving off the legacy ECC ERP platform, opting to pay higher maintenance rates for extended support through 2030. According to the UK and Ireland SAP User Group, 44 percent of surveyed members still run ECC, viewing it as a highly stable system that does not warrant a rushed migration to S/4HANA.",
+          "country": "United Kingdom",
+          "importance": 5,
+          "source": "The Register",
+          "source_url": "https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
+          "image_url": "https://image.theregister.com/?imageId=5310922&width=800",
+          "published": "2026-12-08T11:52:50+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+          "summary": "Sellers of Nvidia artificial intelligence chips are prioritizing orders from U.S. data centers over international clients to avoid complex compliance checks triggered by U.S. export controls aimed at China. Manufacturers have reportedly insisted that multi-million dollar server orders be deployed in American facilities, tightening supply for overseas buyers regardless of whether they have ties to Chinese customers.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108560713-1796048338892-gettyimages-2306474076-NVIDIA.jpeg?v=1796048351&w=1920&h=1080",
+          "published": "2026-12-08T11:59:31+00:00"
+        }
+      ]
+    }
+  ]
+}
