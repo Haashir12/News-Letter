@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-09",
+  "run_timestamp": "2026-12-09T14:09:23.820633+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 13,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Rivian\u2019s answer to Tesla FSD unlocks an investment from Uber",
+          "summary": "Rivian is rolling out a new automated driving feature designed to compete directly with Tesla's Full Self-Driving software. The system allows drivers to operate vehicles hands-free on both highways and city streets, a technical development that has unlocked an investment from Uber.",
+          "country": "United States",
+          "importance": 7,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-point-automated.jpg?resize=1200,799",
+          "published": "2026-12-09T14:00:00+00:00"
+        },
+        {
+          "headline": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network",
+          "summary": "Rivian has unveiled the D2, a purpose-built robotaxi based on its upcoming mid-sized R2 SUV, intended for deployment on Uber's network. Announced at Rivian's AI and Autonomy event in Palo Alto, the vehicle is designed to separate the company's autonomous commercial fleet from its consumer-owned lineup.",
+          "country": "United States",
+          "importance": 7,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/261207_JEFF-OGDEN_AI-DAY-UBER-D2_L1030744-FINAL.jpg?quality=90&strip=all&crop=0%2C10.673995286123%2C100%2C78.652009427754&w=1200",
+          "published": "2026-12-09T14:00:00+00:00"
+        },
+        {
+          "headline": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
+          "summary": "Microsoft President Brad Smith has called on the U.S. Congress to pass AI safety legislation by the first half of 2027 amid growing security concerns and outages. The proposed measures would grant the federal government authority to block AI model releases that fail safety standards and require cloud providers to implement know-your-customer rules.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108555197-1795096110686-108555197-1795095994152-gettyimages-2297781341-kbd25159_zgysjdqr.jpg?v=1795096118&w=1920&h=1080",
+          "published": "2026-12-09T13:53:08+00:00"
+        },
+        {
+          "headline": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+          "summary": "U.S. prosecutors have unsealed criminal charges against individuals accused of conspiring to illegally divert high-performance servers containing export-controlled Nvidia GPUs to China. According to reports, executives at Singapore-based Megaspeed, which facilitated the procurement and shipment of the servers, were in contact with China's Ministry of State Security.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108566651-1796757570537-gettyimages-2308118980-TSCHNEIDER_76366_Megaspeed_International_P9127350.jpeg?v=1796757591&w=1920&h=1080",
+          "published": "2026-12-09T13:34:13+00:00"
+        },
+        {
+          "headline": "'Machine-speed\u2019 defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+          "summary": "The FBI's Cyber Division warned that bad actors are using AI-driven automation, including open-source penetration-testing frameworks powered by large language models, to accelerate cyberattacks. Intrusions and data exfiltration that previously took weeks or months can now occur in under three hours. The warning highlights the urgent need for machine-speed defensive capabilities following recent high-profile breaches across U.S. government and military infrastructure.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108204746-1758924266593-gettyimages-2237218326-Justice_Department_Reportedly_Seeking_Indictment_On_Former_FBI_Director_James_Comey.jpeg?v=1758924323&w=1920&h=1080",
+          "published": "2026-12-09T13:25:39+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "stories": [
+        {
+          "headline": "TikTok Shop is coming to Canada in the first half of 2027",
+          "summary": "TikTok plans to launch TikTok Shop in Canada during the first half of 2027. The expansion will introduce livestream shopping and new e-commerce monetization opportunities for Canadian creators and merchants on the platform.",
+          "country": "Canada",
+          "importance": 4,
+          "source": "BetaKit (Canada)",
+          "source_url": "https://betakit.com/tiktok-shop-is-coming-to-canada-in-the-first-half-of-2027/",
+          "image_url": "https://cdn.betakit.com/wp-content/uploads/2022/06/tiktok_feature_image-150x150.jpg",
+          "published": "2026-12-09T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Palestine",
+      "stories": [
+        {
+          "headline": "Palestinian-founded CareVision raises $500,000 from GrowthX Capital",
+          "summary": "Palestinian-founded healthtech startup CareVision has raised $500,000 from Qatar-based GrowthX Capital. The startup develops AI and computer vision software that analyzes smartphone facial scans to assess physiological indicators for cardiovascular and metabolic health.",
+          "country": "Palestine",
+          "importance": 3,
+          "source": "Wamda (Middle East)",
+          "source_url": "https://www.wamda.com/2026/12/palestinian-founded-carevision-raises-500000-growthx-capital",
+          "image_url": "https://cdn.wamda.com/feature-images/1d8fa45d8820ee2.jpg",
+          "published": "2026-12-09T14:35:24+00:00"
+        }
+      ]
+    }
+  ]
+}
