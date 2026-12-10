@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-10",
+  "run_timestamp": "2026-12-10T16:17:54.307299+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 8,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+          "summary": "Nvidia has disclosed in a delayed 10-Q filing that it is under investigation by the U.S. Securities and Exchange Commission, Department of Justice, and Department of Commerce. The federal agencies are investigating matters related to export control compliance, ties to specific customers, and actions involving CEO Jensen Huang. Additionally, a separate 8-K filing revealed that Huang will take a $1 salary while four senior executives will each receive $15 million in equity awards.",
+          "country": "United States",
+          "importance": 8,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108564935-1796858112778-108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796859056&w=1920&h=1080",
+          "published": "2026-12-10T15:54:28+00:00"
+        },
+        {
+          "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+          "summary": "IBM projected up to $30 billion in annual quantum computing revenue potential within a decade during its Quantum Day investor event in New York. The company highlighted its progress toward fault-tolerant quantum computing systems, building on a previously announced $10 billion investment in quantum technologies over the next five years.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108183656-1754669527774-gettyimages-2218892091-AFP_49Q43G8.jpeg?v=1790597370&w=1920&h=1080",
+          "published": "2026-12-10T15:52:37+00:00"
+        },
+        {
+          "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+          "summary": "Nvidia filed its delayed quarterly financial report, relieving immediate investor concerns after a turbulent period involving CEO Jensen Huang's sudden resignation and quick reinstatement. While the report avoided restating past financials, Huang faces continued scrutiny as he testifies before the U.S. House Intelligence Committee amid ongoing regulatory challenges.",
+          "country": "United States",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080",
+          "published": "2026-12-10T15:41:20+00:00"
+        },
+        {
+          "headline": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+          "summary": "Meta announced new business platform integrations for its Muse AI tool, connecting it with platforms including Adobe, HubSpot, Airtable, Gusto, Hootsuite, Xero, and Zendesk. The company is also testing Muse within eligible Meta One professional subscription plans to offer users higher usage limits and access to additional features.",
+          "country": "United States",
+          "importance": 5,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+          "published": "2026-12-10T16:00:00+00:00"
+        },
+        {
+          "headline": "Meta adds paid plan to Edits with more storage and higher AI limits",
+          "summary": "Meta has introduced a paid subscription tier for its short-form video editing app, Edits. Named Edit Plus, the $4.99 per month plan offers 200GB of cloud storage alongside higher usage limits for the app's AI features. Meta is also introducing a free Edits Cloud tier with 10GB of storage to allow creators to back up and sync project files across iOS and Android devices.",
+          "country": "United States",
+          "importance": 4,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
+          "published": "2026-12-10T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "stories": [
+        {
+          "headline": "UAE\u2019s NARVO secures strategic investment from Huma",
+          "summary": "UK-based AI infrastructure company Huma has announced a strategic investment in UAE deeptech startup NARVO and plans to establish its international headquarters in Abu Dhabi Global Market. As part of the collaboration, NARVO will integrate Huma's AI operating system, HumaOS, with its engineering capabilities to advance physical AI and autonomous robotics systems.",
+          "country": "United Arab Emirates",
+          "importance": 5,
+          "source": "Wamda (Middle East)",
+          "source_url": "https://www.wamda.com/2026/12/uae-narvo-secures-strategic-investment-huma",
+          "image_url": "https://cdn.wamda.com/feature-images/6c08830b5d67d77.jpg",
+          "published": "2026-12-10T15:30:08+00:00"
+        }
+      ]
+    }
+  ]
+}
