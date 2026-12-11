@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-11",
+  "run_timestamp": "2026-12-11T17:33:29.610066+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 5,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "It\u2019s Time for Nvidia to Grow Up\u2014For Better or Worse",
+          "summary": "An investigation by Wired reports that Nvidia's internal processes and corporate structure have struggled to keep pace with its rapid transition into a multitrillion-dollar AI giant. Current and former employees describe fast-and-loose internal operations under CEO Jensen Huang that resemble a startup, raising concerns about corporate governance as the company faces growing geopolitical and regulatory scrutiny in the United States.",
+          "country": "United States",
+          "importance": 6,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+          "image_url": "https://media.wired.com/photos/6b1b3ba1d8ffbb729bb963a4/191:100/w_1280,c_limit/Backchannel-Nvidia-Still-Operates-as-Startup-Business-1172486216.jpg",
+          "published": "2026-12-11T16:50:02+00:00"
+        },
+        {
+          "headline": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "summary": "Karman Industries has raised $320 million at a $1.6 billion post-money valuation as it pivots toward data center cooling infrastructure. The company's heat processing units utilize rocket engine-inspired turbomachinery to move up to 10 megawatts of heat, offering a 10% power reduction compared to traditional chillers.",
+          "country": "United States",
+          "importance": 6,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+          "published": "2026-12-11T16:10:27+00:00"
+        },
+        {
+          "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "summary": "U.S. officials are reportedly considering options for the soft nationalization of artificial intelligence to safeguard national security. However, strict government security clearance protocols regarding foreign citizenship, drug use, and personal history could pose major obstacles for top Silicon Valley AI researchers.",
+          "country": "United States",
+          "importance": 6,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+          "published": "2026-12-11T16:05:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "summary": "Security researcher Eaton Zveare revealed critical vulnerabilities in the immigration and border control systems of six nations, including Nigeria, Ethiopia, Ghana, Zambia, Fiji, and Sri Lanka. The security flaws exposed millions of passports and visa applications online, including documents belonging to high-profile figures such as OpenAI founder Sam Altman, French President Emmanuel Macron, and members of the British royal family. The affected countries have since patched the identified weaknesses.",
+          "country": "Global",
+          "importance": 7,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/147a/live/337272b0-f585-11f1-9aeb-93c1e64a38f2.png",
+          "published": "2026-12-11T17:19:25+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "stories": [
+        {
+          "headline": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "summary": "Chris Curry, co-founder of Acorn Computers and a pioneer of British computing, has died at the age of 80. Curry played a key role in creating the BBC Micro computer, which brought computing into British classrooms during the 1980s, and helped establish the company culture that led to the development of the original Arm processor.",
+          "country": "United Kingdom",
+          "importance": 5,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
+          "published": "2026-12-11T16:02:35+00:00"
+        }
+      ]
+    }
+  ]
+}
