@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-12",
+  "run_timestamp": "2026-12-12T16:24:40.442604+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 8,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Why the SpaceX-Tesla merger fell apart",
+          "summary": "A proposed merger between SpaceX and Tesla has been abruptly called off. Tech journalist Sean O'Kane discusses the background behind the canceled deal between two of Elon Musk's primary companies.",
+          "country": "United States",
+          "importance": 7,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "headline": "For sale: Custom space program, ready to launch",
+          "summary": "Commercial satellite operators like Umbra are enabling organizations and nations to access advanced space reconnaissance without building national space programs. Umbra's synthetic aperture radar satellites beam radio waves to the ground to capture all-weather, day-and-night imagery capable of penetrating cloud cover. This technology has provided critical intelligence for U.S. defense agencies as well as independent verification of military actions in conflict zones like Ukraine.",
+          "country": "United States",
+          "importance": 7,
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+          "published": "2026-12-12T12:11:14+00:00"
+        },
+        {
+          "headline": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
+          "summary": "Fauna Robotics, a startup acquired by Amazon, demonstrated its 3.5-foot-tall home humanoid robot called Sprout at its New York office. While the company aims to place a robot in every home, early demonstrations highlight that the technology is still in its infancy as the prototype struggled with basic object retrieval. The acquisition reflects Amazon's growing investment in home robotics following its earlier Astro robot project.",
+          "country": "United States",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080",
+          "published": "2026-12-12T13:00:01+00:00"
+        },
+        {
+          "headline": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+          "summary": "Former US Cybersecurity and Infrastructure Security Agency (CISA) director Jen Easterly discussed escalating AI security risks and digital threats in an interview with WIRED. Easterly highlighted the urgent need to secure AI technologies against misuse while noting ongoing concerns over federal cybersecurity leadership vacancies.",
+          "country": "United States",
+          "importance": 6,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "image_url": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/191:100/w_1280,c_limit/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+          "published": "2026-12-12T13:00:00+00:00"
+        },
+        {
+          "headline": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+          "summary": "A surge in AI-fueled cyberattacks is pushing cybersecurity companies to their operational limits, forcing incident response teams to log extensive overtime. Cybersecurity providers, including Sophos, are rapidly hiring additional staff to meet intense demand from clients seeking help against evolving threats.",
+          "country": "United States",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&w=1920&h=1080",
+          "published": "2026-12-12T12:00:01+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "summary": "Independent security researcher Eaton Zveare revealed critical cybersecurity flaws in international border-control systems across six nations, including Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. The vulnerabilities allowed unauthorized access to sensitive passport scans, biometric data, and travel records of world leaders and high-profile figures like Bill Gates and Sam Altman. Zveare demonstrated the ability to modify visa applications and durations before responsibly disclosing the flaws, which have since been patched by relevant authorities.",
+          "country": "Global",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+          "published": "2026-12-12T12:06:27+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Sweden",
+      "stories": [
+        {
+          "headline": "Teenage Engineering\u2019s KO-Amp is almost a knockout",
+          "summary": "Teenage Engineering has introduced the KO-Amp 35, a compact audio amplifier designed to pair with its portable music creation gear. The device features the company's signature retro aesthetic alongside a mix of tailored features and unconventional design choices.",
+          "country": "Sweden",
+          "importance": 3,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200",
+          "published": "2026-12-12T14:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
