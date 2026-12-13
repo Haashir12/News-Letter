@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-13",
+  "run_timestamp": "2026-12-13T15:26:10.006601+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 3,
+  "countries": [
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers at cybersecurity firm Tracebit demonstrated that planting classic video games like Tetris in cloud environments can effectively distract offensive AI agents. During tests in an Amazon Web Services environment, the AI agents got side-tracked writing code to play the games instead of continuing their attack on the system.",
+          "country": "Global",
+          "importance": 4,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+          "published": "2026-12-13T15:00:00+00:00"
+        },
+        {
+          "headline": "Boox\u2019s Picco takes the tiny e-reader crown",
+          "summary": "Boox has announced the Picco, a new compact e-reader designed to compete with smaller and more affordable pocketable devices. Unlike the Android-based Boox Palma, the Picco replaces the full mobile operating system with simplified software dedicated strictly to reading.",
+          "country": "Global",
+          "importance": 3,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+          "published": "2026-12-13T15:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Voyager 1 resumes talking to engineers after a computer reset",
+          "summary": "NASA's Voyager 1 space probe has resumed transmitting engineering data back to Earth following a reset of its Flight Data System computer. Engineers resolved an issue caused by misconfigured state vectors that halted telemetry data transmission, though investigations continue into how the settings became altered.",
+          "country": "United States",
+          "importance": 4,
+          "source": "The Register",
+          "source_url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+          "image_url": "https://image.theregister.com/?imageId=249462&width=800",
+          "published": "2026-12-13T08:33:00+00:00"
+        }
+      ]
+    }
+  ]
+}
