@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-15",
+  "run_timestamp": "2026-12-15T21:07:59.989289+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 2,
+  "countries": [
+    {
+      "name": "European Union",
+      "stories": [
+        {
+          "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+          "summary": "Tesla has received approval from European Union member states to deploy its assisted driving software across the bloc. The European Commission announced it will authorize the Netherlands to grant an EU type-approval in January, allowing the system to roll out EU-wide once officially published. Tesla recently rebranded the software in Europe from 'Full Self-Driving' to 'Assisted Driving' to comply with regulatory demands.",
+          "country": "European Union",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108565965-1796682230820-gettyimages-2308224570-TESLA_SPACEX.jpeg?v=1796682289&w=1920&h=1080",
+          "published": "2026-12-15T20:01:12+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Will a cuter robot get physical AI into homes faster?",
+          "summary": "Tuesday Labs has developed Voxel, a small humanoid robot designed to serve as a domestic assistant for household tasks like tidying up. To make physical AI more approachable for consumers, the startup prioritized expressiveness and hired a Pixar animator to design the robot's movements.",
+          "country": "United States",
+          "importance": 5,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+          "published": "2026-12-15T20:28:45+00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-15 — Global Signal</title>
+<meta name="description" content="A weekly dispatch of the world's most notable tech developments, organized by country.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Archivo:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="masthead">
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>LAST CHECK: December 15, 2026 · 2 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 15, 2026 · 2 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 15, 2026 · 2 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+    </div>
+  </div>
+  <div class="masthead__inner">
+    <p class="masthead__mark">
+      <a href="../index.html" class="masthead__lockup">
+        <img src="../assets/logo-mark.svg" alt="" class="masthead__logo" width="40" height="40">
+        Global Signal
+      </a>
+    </p>
+    <p class="masthead__tagline">Tech developments from around the world, by dateline — checked automatically, every day.</p>
+  </div>
+</div>
+
+<nav class="country-nav" aria-label="Filter by country">
+  <a href="#top" class="country-nav__all is-active" data-filter="all">All</a>
+  
+  <a href="#european-union" data-filter="european-union">European Union<span class="count">1</span></a>
+  
+  <a href="#united-states" data-filter="united-states">United States<span class="count">1</span></a>
+  
+</nav>
+
+
+<main>
+  <p class="run-note"><strong>Checked December 15, 2026</strong> — 2 stories across 2 countries.</p>
+
+  
+  <section class="dispatch" id="european-union">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">European Union</span>
+      <span class="dateline__date">December 15, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system</h2>
+        <img class="story__media" src="https://image.cnbcfm.com/api/v1/image/108565965-1796682230820-gettyimages-2308224570-TESLA_SPACEX.jpeg?v=1796682289&w=1920&h=1080" alt="" loading="lazy">
+        <p class="story__body">Tesla has received approval from European Union member states to deploy its assisted driving software across the bloc. The European Commission announced it will authorize the Netherlands to grant an EU type-approval in January, allowing the system to roll out EU-wide once officially published. Tesla recently rebranded the software in Europe from 'Full Self-Driving' to 'Assisted Driving' to comply with regulatory demands.</p>
+        <p class="story__source">December 15, 2026 · Source: <a href="https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html" rel="noopener" target="_blank">CNBC Technology</a></p>
+      </article>
+      
+    
+  </section>
+  
+  <section class="dispatch" id="united-states">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">United States</span>
+      <span class="dateline__date">December 15, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">Will a cuter robot get physical AI into homes faster?</h2>
+        <img class="story__media" src="https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200" alt="" loading="lazy">
+        <p class="story__body">Tuesday Labs has developed Voxel, a small humanoid robot designed to serve as a domestic assistant for household tasks like tidying up. To make physical AI more approachable for consumers, the startup prioritized expressiveness and hired a Pixar animator to design the robot's movements.</p>
+        <p class="story__source">December 15, 2026 · Source: <a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/" rel="noopener" target="_blank">TechCrunch</a></p>
+      </article>
+      
+    
+  </section>
+  
+</main>
+
+<footer class="site-footer">
+  <p>Global Signal is generated automatically by a daily script that reads public tech-news feeds and summarizes them. The homepage shows a rolling 30 days of coverage. It can make mistakes — check the linked source before relying on anything here. · <a href="../archive.html">Archive</a> · <a href="../subscribe.html">Subscribe</a> · <a href="../index.html">Latest</a></p>
+</footer>
+<script>
+(function () {
+  var pills = document.querySelectorAll('.country-nav a[data-filter]');
+  var sections = document.querySelectorAll('.dispatch');
+  if (!pills.length || !sections.length) return;
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = pill.getAttribute('data-filter');
+
+      pills.forEach(function (p) { p.classList.remove('is-active'); });
+      pill.classList.add('is-active');
+
+      sections.forEach(function (sec) {
+        sec.style.display = (target === 'all' || sec.id === target) ? '' : 'none';
+      });
+
+      var top = document.getElementById('top');
+      if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
