@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "run_timestamp": "2026-12-16T13:07:05.680760+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 4,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "summary": "A coalition of four U.S. state attorneys general has filed a lawsuit against major U.S. and Chinese artificial intelligence companies, including OpenAI, Anthropic, Meta, Alphabet, and DeepSeek. The suit alleges that the companies are rapidly deploying advanced AI models without adequately addressing existing safety risks. The prosecutors are asking the U.S. District Court in Rhode Island to mandate independent safety oversight, hold the firms liable for harms caused by their models, and enforce whistleblower protections.",
+          "country": "United States",
+          "importance": 8,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
+          "published": "2026-12-16T12:48:14+00:00"
+        },
+        {
+          "headline": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+          "summary": "U.S. House Democrats have introduced the Ukraine Satellite Communications Accountability Act, which seeks to freeze new federal funding, launch licenses, and NASA contracts for SpaceX. The proposed legislation would halt new agreements until an independent commission completes an investigation into restrictions placed on Starlink and Starshield satellite services in Ukraine. Exceptions to the freeze would be limited to critical situations, such as protecting crew safety or completing missions already underway.",
+          "country": "United States",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108441771-1792585938123-gettyimages-2204055550-UKRAINE_STARLINK.jpeg?v=1792783422&w=1920&h=1080",
+          "published": "2026-12-16T12:00:01+00:00"
+        },
+        {
+          "headline": "AI shopping is glitchy, messy, and maybe great for business",
+          "summary": "AI-powered shopping tools and conversational agents are increasingly being integrated into online retail, offering new interactive discovery methods despite early glitches and interface issues. Tech companies and retailers view these AI shopping implementations as a major growth driver that could fundamentally reshape how consumers browse and buy products online.",
+          "country": "United States",
+          "importance": 5,
+          "source": "The Verge",
+          "source_url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "published": "2026-12-16T12:00:00+00:00"
+        },
+        {
+          "headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "summary": "A US magistrate judge ruled that a self-represented litigant violated a court protective order by feeding confidential Airbnb documents into OpenAI's Codex model while generating his legal arguments. The case highlights emerging legal and privacy risks associated with uploading sensitive third-party data into generative AI tools during litigation.",
+          "country": "United States",
+          "importance": 4,
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+          "published": "2026-12-16T12:15:53+00:00"
+        }
+      ]
+    }
+  ]
+}
