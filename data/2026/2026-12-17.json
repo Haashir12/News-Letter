@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-17",
+  "run_timestamp": "2026-12-17T07:59:24.006094+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 1,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "India Should Hold Off On Legalising Crypto: Parl Panel Chief",
+          "summary": "The chairman of India's Parliamentary Standing Committee on Finance has advised that the country should delay legalizing cryptocurrencies until robust oversight mechanisms are established. The recommendation highlights the need for a comprehensive regulatory framework to manage risks associated with digital assets before formal integration into the financial ecosystem.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/india-should-hold-off-on-legalising-crypto-parl-panel-chief/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Crypto-story-1.jpg",
+          "published": "2026-12-17T06:35:33+00:00"
+        }
+      ]
+    }
+  ]
+}
