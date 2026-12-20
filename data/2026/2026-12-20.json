@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-20",
+  "run_timestamp": "2026-12-20T07:31:25.151081+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 5,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For \u20b960 Cr",
+          "summary": "Indian edtech company PhysicsWallah has acquired a 30% stake in higher education platform College Vidya for \u20b960 Cr ($7.2 million). The strategic investment aims to strengthen PhysicsWallah's footprint in online higher education and career counseling services.",
+          "country": "India",
+          "importance": 5,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-ftr-2-1.jpg",
+          "published": "2026-12-19T23:31:07+00:00"
+        },
+        {
+          "headline": "Why Atomberg Needs More Than Fans After Dream Debut",
+          "summary": "Indian consumer electronics startup Atomberg Technologies is expanding its product strategy beyond its flagship energy-efficient BLDC ceiling fans. The company is diversifying its lineup into broader home appliances and smart hardware as it scales its market presence across direct-to-consumer and traditional retail channels.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/atomberg-Outline-Design-ftr.jpg",
+          "published": "2026-12-20T05:30:35+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+          "summary": "An air traffic controller at the Federal Aviation Administration has submitted a whistleblower disclosure to Congress regarding the deployment of an AI system called SMART. The disclosure alleges that hasty implementation of the tool has resulted in recommendations that contradict local human experts, creating confusion and additional workload for air traffic controllers.",
+          "country": "United States",
+          "importance": 6,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+          "published": "2026-12-19T20:43:28+00:00"
+        },
+        {
+          "headline": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
+          "summary": "New York Governor Kathy Hochul announced she will veto a statewide bill banning surveillance pricing, a practice where algorithms alter product prices based on a consumer's personal data. The veto prevents state law from preempting a separate New York City surveillance pricing ban, allowing the city's regulation to move forward as scheduled for December 2027.",
+          "country": "United States",
+          "importance": 4,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800",
+          "published": "2026-12-19T21:26:42+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "stories": [
+        {
+          "headline": "Resquad AI launches Arabic-first vibe coding platform",
+          "summary": "Resquad AI has announced the launch of Idea to Market, an Arabic-first vibe coding platform designed to convert plain-language descriptions into functional software prototypes. The platform features an AI-guided conversational interface in both Arabic and English, allowing non-technical founders to generate working MVPs, retain source code ownership, and connect with Resquad's marketplace of software engineers for production deployment.",
+          "country": "United Arab Emirates",
+          "importance": 4,
+          "source": "Wamda (Middle East)",
+          "source_url": "https://www.wamda.com/2026/12/resquad-ai-launches-arabic-vibe-coding-platform",
+          "image_url": "https://cdn.wamda.com/feature-images/e1f2cbb8cd6fc51.jpg",
+          "published": "2026-12-20T01:37:39+00:00"
+        }
+      ]
+    }
+  ]
+}
