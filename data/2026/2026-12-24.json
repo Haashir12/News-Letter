@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24",
+  "run_timestamp": "2026-12-24T08:13:25.887836+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 7,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+          "summary": "Indian central agencies reportedly flagged IP addresses originating from China and Hong Kong a month before they were used in a cybersecurity breach at the Bank of Maharashtra. The incident highlights potential delays in acting upon threat intelligence shared by national agencies to secure banking infrastructure.",
+          "country": "India",
+          "importance": 5,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/ai-fraud-featured.png",
+          "published": "2026-12-24T06:02:22+00:00"
+        },
+        {
+          "headline": "Ather Revs Up In 2026, The AI Funding Boom & More",
+          "summary": "Ather Energy has reportedly taken the lead over rival Ola Electric in India's electric two-wheeler (E2W) market. The shift highlights changing competitive dynamics and market performance within India's electric vehicle sector.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-73.png",
+          "published": "2026-12-24T02:30:15+00:00"
+        },
+        {
+          "headline": "The hardest job in a garment factory is knowing where every order is. Daita Labs wants AI to do it",
+          "summary": "Daita Labs is developing AI solutions to automate order tracking within garment factories, targeting major manufacturing hubs such as Tiruppur, India. The technology aims to replace manual tracking methods on factory floors with real-time digital operational tracking.",
+          "country": "India",
+          "importance": 3,
+          "source": "e27 (Southeast Asia)",
+          "source_url": "https://e27.co/the-hardest-job-in-a-garment-factory-is-knowing-where-every-order-is-daita-labs-wants-ai-to-do-it-20261224/",
+          "image_url": "https://e27.co/wp-content/uploads/2026/12/Daita_Labs.jpeg",
+          "published": "2026-12-24T07:27:24+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
+          "summary": "Cybersecurity experts warn that artificial intelligence is accelerating the speed and scale of cyberattacks worldwide, with threats expected to cause even greater disruption in 2027. Recent incidents, including an outage at U.S. financial firm Principal Financial Group, show signs of AI involvement as security firm CrowdStrike reported detecting roughly 600 AI-assisted intrusions over a two-month period.",
+          "country": "Global",
+          "importance": 7,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+          "published": "2026-12-24T06:00:02+00:00"
+        }
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "stories": [
+        {
+          "headline": "Kiwi legal tech Dispute Buddy banks $680,000 Seed raise as it hits $1 million in sales",
+          "summary": "New Zealand legal tech startup Dispute Buddy has raised A$680,000 in a seed round at a valuation of A$15.7 million while crossing $1 million in sales. The company's platform uses AI to analyze communication records to flag signs of coercive control for use by family lawyers, domestic abuse victims, and law enforcement agencies.",
+          "country": "New Zealand",
+          "importance": 3,
+          "source": "Startup Daily (Australia)",
+          "source_url": "https://www.startupdaily.net/topic/funding/kiwi-legal-tech-dispute-buddy-banks-680000-seed-raise-as-it-hits-1-million-in-sales/",
+          "image_url": "https://assets.startupdaily.net/wp-content/uploads/sites/7/2026/10/Dispute_buddy.jpg?quality=70&w=840",
+          "published": "2026-12-24T07:51:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "South Korea",
+      "stories": [
+        {
+          "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "summary": "Artificial intelligence technology significantly impacted South Korea throughout 2026, driving market rallies, shaping chipmaker pay disputes, and boosting interest in semiconductor degrees. Broadcasters also integrated generative AI into national election coverage, while memory chip demand propelled the benchmark KOSPI index to record highs above 5,000.",
+          "country": "South Korea",
+          "importance": 5,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080",
+          "published": "2026-12-24T06:41:17+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Four in 10 developers have shipped AI-written code they did not fully understand",
+          "summary": "A survey of 1,000 software developers in the US and Canada found that 40% have shipped AI-generated code to production without fully understanding how it works. The trend underscores rising concerns regarding software quality, long-term code maintainability, and potential security risks as AI coding tools become standard in developer workflows.",
+          "country": "United States",
+          "importance": 5,
+          "source": "e27 (Southeast Asia)",
+          "source_url": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
+          "image_url": "https://e27.co/wp-content/uploads/2026/12/AI_developers.jpeg",
+          "published": "2026-12-24T01:30:44+00:00"
+        }
+      ]
+    }
+  ]
+}
