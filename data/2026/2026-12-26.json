@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-26",
+  "run_timestamp": "2026-12-26T08:04:46.431316+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 8,
+  "countries": [
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "China warns of global economic chaos over US chip law",
+          "summary": "China's Commerce Ministry has warned that new US legislation tightening controls on semiconductor exports and chipmaking equipment will cause massive disruption to international supply chains. The US bill, which President Donald Trump confirmed he will sign following congressional approval, imposes stricter licensing and location-tracking requirements for advanced technology critical to AI. China stated that it will take resolute countermeasures in response to the restrictions.",
+          "country": "United States",
+          "importance": 8,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "published": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "headline": "Folding Phones Finally Broke Through in 2026",
+          "summary": "Apple's launch of the iPhone Duo in September 2026 significantly increased mainstream consumer awareness of foldable smartphones, driving renewed interest across both iOS and rival Android devices. Prior to Apple's entry into the category, foldables accounted for just 2 percent of the global smartphone market despite years of technical refinements by manufacturers such as Samsung, Google, and Motorola.",
+          "country": "United States",
+          "importance": 7,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+          "image_url": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/191:100/w_1280,c_limit/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+          "published": "2026-12-25T11:00:00+00:00"
+        },
+        {
+          "headline": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+          "summary": "Wired has detailed tips for customizing the display and logo lighting on Apple's OLED Touchscreen MacBook Pro. The guide highlights Terminal commands as well as third-party apps like Backglow to control the returning glowing Apple logo on the laptop lid.",
+          "country": "United States",
+          "importance": 3,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+          "image_url": "https://media.wired.com/photos/6b21c8a64f84a2827157f513/191:100/w_1280,c_limit/02-display.jpg",
+          "published": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "headline": "Element Roku TV Smart Projector Review: Simply Budget",
+          "summary": "Wired reviewed the $280 Element Roku TV Smart Projector, an entry-level 1080p projector featuring built-in Roku TV software. While it provides an intuitive interface and supports a projected image size up to 160 inches, performance is limited by its low 800-lumen brightness and basic HD resolution.",
+          "country": "United States",
+          "importance": 3,
+          "source": "Wired",
+          "source_url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+          "image_url": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/191:100/w_1280,c_limit/Review--Element-Roku-TV-Smart-Projector.jpg",
+          "published": "2026-12-25T11:15:00+00:00"
+        },
+        {
+          "headline": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
+          "summary": "An opinion piece on smart home device repairability highlights how products like the Google Nest Protect must be entirely replaced after 10 years due to soldered carbon monoxide sensors. The article encourages consumers to prioritize repairability and modular design when selecting tech gifts.",
+          "country": "United States",
+          "importance": 3,
+          "source": "Ars Technica",
+          "source_url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+          "published": "2026-12-25T11:00:28+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "summary": "AI researchers are increasingly leaving their positions due to concerns that rapid artificial intelligence development is outstripping safety protocols. This workforce trend is fueling a growing push for stricter regulation as companies race toward superintelligence.",
+          "country": "Global",
+          "importance": 6,
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+          "published": "2026-12-25T23:25:29+00:00"
+        },
+        {
+          "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "summary": "Artificial intelligence is supercharging the speed and volume of cyberattacks globally, though hackers continue to rely on traditional entry vectors like phishing and stolen credentials. According to Check Point Software, organizations faced an average of 2,332 weekly cyberattacks in November, up 16% from the previous year, alongside a record 1,123 reported ransomware incidents.",
+          "country": "Global",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+          "published": "2026-12-25T12:00:01+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "stories": [
+        {
+          "headline": "German voice actors who fear being dubbed out of existence by AI",
+          "summary": "German voice actors are expressing concern over Netflix contracts that could allow their recorded voices to be used to train AI models. Although the actors' union BFFS recently negotiated a updated contract with Netflix, it lacks an explicit right for actors to object to AI voice training, dividing the local dubbing industry.",
+          "country": "Germany",
+          "importance": 5,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+          "published": "2026-12-26T00:15:05+00:00"
+        }
+      ]
+    }
+  ]
+}
