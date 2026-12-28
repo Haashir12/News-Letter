@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "run_timestamp": "2026-12-28T09:17:02.379119+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 4,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+          "summary": "India's Union Minister for Electronics and IT, Ashwini Vaishnaw, stated that the government views companies developing generative AI applications as service providers rather than intermediaries. This distinction could impact whether AI developers qualify for safe harbor protections under the country's Information Technology Act, potentially making them directly responsible for AI-generated content.",
+          "country": "India",
+          "importance": 6,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ashwini-Vaishnaw-Web-1.jpg",
+          "published": "2026-12-28T06:02:48+00:00"
+        },
+        {
+          "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+          "summary": "Axis Bank disclosed a cybersecurity incident, adding to a recent series of security breaches targeting Indian financial institutions. The trend highlights rising security risks across India's banking sector as multiple major institutions report cyberattacks in recent weeks.",
+          "country": "India",
+          "importance": 6,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/India-cyberattack-featured.png",
+          "published": "2026-12-28T05:40:35+00:00"
+        },
+        {
+          "headline": "Eternal Crosses \u20b9500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+          "summary": "Eternal, the parent company of Zomato, recorded over \u20b9500 crore in combined net order value across its Blinkit, Zomato, and District platforms on Christmas Day. The milestone highlights surging holiday demand across food delivery and quick-commerce services in India.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-eternal.jpg",
+          "published": "2026-12-28T07:06:08+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "stories": [
+        {
+          "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "summary": "Singapore has filed criminal charges against technology firm Megaspeed related to the illicit transfer of computer servers containing Nvidia chips. The Singapore-based company is also under investigation by US authorities over suspected violations of export controls for illegally shipping Nvidia hardware to China.",
+          "country": "Singapore",
+          "importance": 7,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+          "published": "2026-12-28T03:37:58+00:00"
+        }
+      ]
+    }
+  ]
+}
