@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-30",
+  "run_timestamp": "2026-12-30T08:56:37.036764+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 6,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "Can Battery Smart\u2019s \u20b91,650 Cr IPO Clear The Path To Profits?",
+          "summary": "Indian electric vehicle battery-swapping startup Battery Smart is planning a \u20b91,650 crore ($198 million) initial public offering (IPO) to fund its expansion and reach profitability. The company provides commercial EV drivers with access to a battery-as-a-service network, allowing them to swap depleted batteries for fully charged ones rather than purchasing expensive battery packs.",
+          "country": "India",
+          "importance": 5,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-ftr.jpg",
+          "published": "2026-12-30T06:22:24+00:00"
+        },
+        {
+          "headline": "India\u2019s Defence AI And The Missing Link",
+          "summary": "An analysis of India's defence AI landscape examines the challenges military forces face when attempting to convert increased intelligence data into actionable decisions. The piece highlights technological and operational gaps in integrating artificial intelligence and autonomous systems like drones into existing command structures.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Defense-ai_AI-Shift-ftr.jpg",
+          "published": "2026-12-30T05:30:48+00:00"
+        },
+        {
+          "headline": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+          "summary": "Indian autonomous driving technology startup Minus Zero has shut down operations five years after its founding. Additionally, supply chain and logistics SaaS provider FarEye has filed its Draft Red Herring Prospectus to initiate an initial public offering.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-77.png",
+          "published": "2026-12-30T02:30:51+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Global",
+      "stories": [
+        {
+          "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+          "summary": "A series of cyberattacks targeting banks in Singapore, India, Taiwan, Indonesia, and Malaysia resulted in approximately $20 million in unauthorized transfers. In response to the incidents, industry experts warn consumers in the region to expect tighter transfer limits and potential service suspensions as financial institutions bolster security measures.",
+          "country": "Global",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
+          "published": "2026-12-30T07:50:23+00:00"
+        },
+        {
+          "headline": "AI could create a world of winner-take-all economies",
+          "summary": "According to research from Epoch AI, the United States captured an estimated 78 percent of all newly deployed AI computing power globally in the first half of 2026. This extreme concentration of AI hardware infrastructure threatens to widen economic inequality between developed and developing nations, potentially fostering winner-take-all economies.",
+          "country": "Global",
+          "importance": 6,
+          "source": "e27 (Southeast Asia)",
+          "source_url": "https://e27.co/ai-could-create-a-world-of-winner-take-all-economies-20261217/",
+          "image_url": "https://e27.co/wp-content/uploads/2026/11/e27-17.png",
+          "published": "2026-12-30T02:00:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+          "summary": "Anthropic faced user backlash after it was revealed that an undisclosed fraud-prevention test in its Claude Desktop application collected device telemetry, including disk encryption status and VPN usage. The company stated the test ran on fewer than 10% of users between Dec. 15 and Dec. 27 to identify bulk fake accounts and did not read chats or documents, though it acknowledged the code had access to broader system data.",
+          "country": "United States",
+          "importance": 6,
+          "source": "CNBC Technology",
+          "source_url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "image_url": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+          "published": "2026-12-30T04:37:33+00:00"
+        }
+      ]
+    }
+  ]
+}
