@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-12-31 — Global Signal</title>
+<meta name="description" content="A weekly dispatch of the world's most notable tech developments, organized by country.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Archivo:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="masthead">
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>LAST CHECK: December 31, 2026 · 3 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 31, 2026 · 3 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+      <span>LAST CHECK: December 31, 2026 · 3 STORIES · 2 COUNTRIES · NEXT CHECK: TOMORROW</span>
+    </div>
+  </div>
+  <div class="masthead__inner">
+    <p class="masthead__mark">
+      <a href="../index.html" class="masthead__lockup">
+        <img src="../assets/logo-mark.svg" alt="" class="masthead__logo" width="40" height="40">
+        Global Signal
+      </a>
+    </p>
+    <p class="masthead__tagline">Tech developments from around the world, by dateline — checked automatically, every day.</p>
+  </div>
+</div>
+
+<nav class="country-nav" aria-label="Filter by country">
+  <a href="#top" class="country-nav__all is-active" data-filter="all">All</a>
+  
+  <a href="#india" data-filter="india">India<span class="count">2</span></a>
+  
+  <a href="#united-states" data-filter="united-states">United States<span class="count">1</span></a>
+  
+</nav>
+
+
+<main>
+  <p class="run-note"><strong>Checked December 31, 2026</strong> — 3 stories across 2 countries.</p>
+
+  
+  <section class="dispatch" id="india">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">India</span>
+      <span class="dateline__date">December 31, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions</h2>
+        <img class="story__media" src="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-37-1.jpg" alt="" loading="lazy">
+        <p class="story__body">Indian cryptocurrency exchange CoinSwitch has sought clarity on the applicability of the Foreign Exchange Management Act (FEMA) to virtual digital assets amid an investigation by the Enforcement Directorate. The probe examines transactions totaling ₹47,000 crore as Indian authorities step up scrutiny over foreign exchange compliance among crypto platforms.</p>
+        <p class="story__source">December 31, 2026 · Source: <a href="https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/" rel="noopener" target="_blank">Inc42 (India)</a></p>
+      </article>
+      
+      <article class="story">
+        <h2 class="story__headline">Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests</h2>
+        <img class="story__media" src="https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-aerospace-ftr.jpg" alt="" loading="lazy">
+        <p class="story__body">Indian aviation startup LAT Aerospace, co-founded by Zomato's Deepinder Goyal and Surobhi Das, has completed a multi-flight test campaign with a new sub-scale aircraft. During the trials, the startup demonstrated a short take-off distance of under 10 metres.</p>
+        <p class="story__source">December 31, 2026 · Source: <a href="https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/" rel="noopener" target="_blank">Inc42 (India)</a></p>
+      </article>
+      
+    
+  </section>
+  
+  <section class="dispatch" id="united-states">
+    <div class="dateline">
+      <span class="lamp "></span>
+      <span class="dateline__place">United States</span>
+      <span class="dateline__date">December 31, 2026</span>
+    </div>
+
+    
+      
+      <article class="story">
+        <h2 class="story__headline">Trump signs legislation to ban Chinese cars from US market</h2>
+        <img class="story__media" src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg" alt="" loading="lazy">
+        <p class="story__body">US President Donald Trump has signed the Connected Vehicle Security Act, banning the import, manufacture, and sale of Chinese motor vehicles and related technology in the United States until at least 2042. Passed with bipartisan support, the law aims to address national security concerns regarding connected vehicle software and hardware, granting the Commerce Department authority to extend the ban indefinitely.</p>
+        <p class="story__source">December 31, 2026 · Source: <a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss" rel="noopener" target="_blank">BBC Technology</a></p>
+      </article>
+      
+    
+  </section>
+  
+</main>
+
+<footer class="site-footer">
+  <p>Global Signal is generated automatically by a daily script that reads public tech-news feeds and summarizes them. The homepage shows a rolling 30 days of coverage. It can make mistakes — check the linked source before relying on anything here. · <a href="../archive.html">Archive</a> · <a href="../subscribe.html">Subscribe</a> · <a href="../index.html">Latest</a></p>
+</footer>
+<script>
+(function () {
+  var pills = document.querySelectorAll('.country-nav a[data-filter]');
+  var sections = document.querySelectorAll('.dispatch');
+  if (!pills.length || !sections.length) return;
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = pill.getAttribute('data-filter');
+
+      pills.forEach(function (p) { p.classList.remove('is-active'); });
+      pill.classList.add('is-active');
+
+      sections.forEach(function (sec) {
+        sec.style.display = (target === 'all' || sec.id === target) ? '' : 'none';
+      });
+
+      var top = document.getElementById('top');
+      if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
+</body>
+</html>

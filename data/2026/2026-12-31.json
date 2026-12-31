@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-31",
+  "run_timestamp": "2026-12-31T08:54:31.971682+00:00",
+  "status": "updated",
+  "message": null,
+  "total_stories": 3,
+  "countries": [
+    {
+      "name": "India",
+      "stories": [
+        {
+          "headline": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into \u20b947,000 Cr Transactions",
+          "summary": "Indian cryptocurrency exchange CoinSwitch has sought clarity on the applicability of the Foreign Exchange Management Act (FEMA) to virtual digital assets amid an investigation by the Enforcement Directorate. The probe examines transactions totaling \u20b947,000 crore as Indian authorities step up scrutiny over foreign exchange compliance among crypto platforms.",
+          "country": "India",
+          "importance": 5,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-37-1.jpg",
+          "published": "2026-12-31T06:40:18+00:00"
+        },
+        {
+          "headline": "Deepinder Goyal\u2019s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+          "summary": "Indian aviation startup LAT Aerospace, co-founded by Zomato's Deepinder Goyal and Surobhi Das, has completed a multi-flight test campaign with a new sub-scale aircraft. During the trials, the startup demonstrated a short take-off distance of under 10 metres.",
+          "country": "India",
+          "importance": 4,
+          "source": "Inc42 (India)",
+          "source_url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+          "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-aerospace-ftr.jpg",
+          "published": "2026-12-31T07:04:49+00:00"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "stories": [
+        {
+          "headline": "Trump signs legislation to ban Chinese cars from US market",
+          "summary": "US President Donald Trump has signed the Connected Vehicle Security Act, banning the import, manufacture, and sale of Chinese motor vehicles and related technology in the United States until at least 2042. Passed with bipartisan support, the law aims to address national security concerns regarding connected vehicle software and hardware, granting the Commerce Department authority to extend the ban indefinitely.",
+          "country": "United States",
+          "importance": 8,
+          "source": "BBC Technology",
+          "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+          "published": "2026-12-31T07:20:23+00:00"
+        }
+      ]
+    }
+  ]
+}
